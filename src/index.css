@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+/* Control-cabinet palette: grey backplate, IEC wire colours, signal-lamp green */
+@theme {
+  --color-panel: #d3d8da;
+  --color-plate: #e8ebec;
+  --color-ink: #1f2933;
+  --color-mute: #4f5c67;
+  --color-rail: #2b343b;
+  --color-live: #f08000;
+  --color-dc: #2457a6;
+  --color-led: #1e9e5a;
+  --color-hot: #c8372d;
+  --font-display: "Barlow Condensed", sans-serif;
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+body {
+  background-color: var(--color-panel);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  background-image: radial-gradient(rgba(31, 41, 51, .13) 1.2px, transparent 1.4px);
+  background-size: 22px 22px; /* perforated mounting plate */
+}
+
+/* current flowing along a wire */
+@keyframes flow { to { stroke-dashoffset: -24; } }
+.flow { stroke-dasharray: 8 4; animation: flow .7s linear infinite; }
+.belt { animation-duration: .27s; }            /* matches box speed in Plant */
+.paused { animation-play-state: paused; }
+
+@keyframes wirev { to { background-position: 0 24px, 0 0; } }
+.wire-v {
+  background:
+    repeating-linear-gradient(to bottom, var(--color-live) 0 8px, transparent 8px 24px),
+    rgba(31, 41, 51, .28);
+  background-size: 100% 24px, 100% 100%;
+  animation: wirev .9s linear infinite;
+}
+
+@keyframes blink { 50% { opacity: .25; } }
+.blink { animation: blink 1.4s steps(1) infinite; }
+
+:focus-visible { outline: 3px solid var(--color-live); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; scroll-behavior: auto !important; }
+}

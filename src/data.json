@@ -1,0 +1,736 @@
+{
+ "about": [
+  "I am an Electrical Engineer with a passion for Industrial Automation, Telecommunications, and Robotics. Currently working at H & B Tech - Concern of Hyundai Movex Co., Ltd., managing fully automated Cargo Handling Systems at Dhaka New Export & Import Cargo Terminal.",
+  "I thrive on tackling complex engineering challenges — from maintaining ASRS and SRM systems to designing HVAC layouts in AutoCAD and building advanced PLC-HMI automation projects.",
+  "I am a continuous learner, always seeking to sharpen my skills in PLC programming, SCADA, HMI systems, and industrial networking."
+ ],
+ "details": [
+  {
+   "label": "Location",
+   "value": "Dhaka, Bangladesh"
+  },
+  {
+   "label": "Email",
+   "value": null
+  },
+  {
+   "label": "Phone",
+   "value": "+880 1822 889034"
+  },
+  {
+   "label": "Languages",
+   "value": "English, Bangla"
+  }
+ ],
+ "timeline": [
+  {
+   "date": [
+    "Jun 2024",
+    "— Present"
+   ],
+   "company": "H & B Tech - Concern of Hyundai Movex Co., Ltd. · Dhaka",
+   "role": "Electrical Engineer",
+   "desc": "Operation, maintenance, and troubleshooting of the fully automated Cargo Handling System (CHS) at Dhaka New Export & Import Cargo Terminal — covering ASRS, SRM, ETV, Workstations, Dock Levelers, CMS, TCS, WCS, PLC control systems, industrial networking, and IT infrastructure.",
+   "badge": "Current Role"
+  },
+  {
+   "date": [
+    "Nov 2024",
+    "— Present"
+   ],
+   "company": "Ulterior Engineering Ltd. · Mohakhali",
+   "role": "Industrial Automation Professional (Training)",
+   "desc": "Comprehensive training in Motor Control via SCADA, VFD, PLC, and HMI (Siemens). Focus on operation, troubleshooting, and maintenance of automated systems.",
+   "badge": "Ongoing Training"
+  },
+  {
+   "date": [
+    "Nov 2023",
+    "— May 2024"
+   ],
+   "company": "Magpie Electronics Ltd.",
+   "role": "Assistant Engineer",
+   "desc": "Design Engineer for HVAC Systems using AutoCAD. Delivered accurate technical drawings and design documentation for various projects.",
+   "badge": null
+  },
+  {
+   "date": [
+    "May 2023",
+    "— Sep 2023"
+   ],
+   "company": "BRAC Institute of Skill Development · Dhaka",
+   "role": "PLC & Industrial Automation (Training)",
+   "desc": "Hands-on training in Manual Motor Controlling, Motor Control using VFD, PLC, and HMI. Foundational exposure to real-world industrial automation setups.",
+   "badge": null
+  },
+  {
+   "date": [
+    "Earlier"
+   ],
+   "company": "Adex Engineering Ltd. · Gazipur",
+   "role": "Internship",
+   "desc": "Practical experience in project management and effective problem-solving within an engineering environment.",
+   "badge": null
+  }
+ ],
+ "groups": [
+  {
+   "title": "Mega Projects — PLC & HMI",
+   "badge": "Flagship",
+   "mega": true,
+   "items": [
+    {
+     "num": "MEGA #01",
+     "title": "Multifunctional Conveyor System",
+     "desc": "Designed and implemented a multifunctional conveyor system capable of efficient material handling, sorting, and directional control in an automated industrial environment.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "HMI",
+       false
+      ],
+      [
+       "Material Handling",
+       false
+      ],
+      [
+       "Sorting",
+       false
+      ]
+     ]
+    },
+    {
+     "num": "MEGA #02",
+     "title": "Wooden Particle Mills Project",
+     "desc": "PLC and HMI based system for processing wood materials into uniform particle sizes with efficient and controlled operation.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "HMI",
+       false
+      ],
+      [
+       "Process Control",
+       false
+      ],
+      [
+       "Siemens",
+       false
+      ]
+     ]
+    },
+    {
+     "num": "MEGA #03",
+     "title": "Automatic Car Wash System",
+     "desc": "PLC and HMI based automated car washing system ensuring consistent cleaning performance with minimal human intervention and optimized resource usage.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "HMI",
+       false
+      ],
+      [
+       "Automation",
+       false
+      ]
+     ]
+    },
+    {
+     "num": "MEGA #04",
+     "title": "Oil Mills Project",
+     "desc": "PLC and HMI based oil extraction system that maximizes production efficiency while maintaining consistent quality and safe operation.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "HMI",
+       false
+      ],
+      [
+       "Oil Extraction",
+       false
+      ],
+      [
+       "Safety",
+       false
+      ]
+     ]
+    },
+    {
+     "num": "MEGA #05",
+     "title": "Industrial Washing Machine",
+     "desc": "PLC and HMI based industrial washing system delivering high-capacity, efficient, and consistent cleaning with optimized water and energy usage.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "HMI",
+       false
+      ],
+      [
+       "Energy Optimization",
+       false
+      ]
+     ]
+    },
+    {
+     "num": "MEGA #06",
+     "title": "FCU — Fan Coil Unit (HVAC)",
+     "desc": "PLC and HMI based HVAC control system using fan coil units to maintain optimal indoor temperature, air quality, and energy efficiency.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "HMI",
+       false
+      ],
+      [
+       "HVAC",
+       false
+      ],
+      [
+       "Energy Efficiency",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Core PLC Projects",
+   "badge": "#01 — #10",
+   "mega": false,
+   "items": [
+    {
+     "num": "#01",
+     "title": "Traffic Light Control System",
+     "desc": "Timer-based PLC sequence controlling Red, Yellow, Green traffic lights.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Timer Logic",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#02",
+     "title": "Automatic Water Tank Filling",
+     "desc": "Automates tank filling using level sensors for real-time monitoring and control.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Sensors",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#03",
+     "title": "Conveyor Belt Sorting System",
+     "desc": "Detects and sorts items by size using sensors and actuators on a belt.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Actuators",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#04",
+     "title": "Elevator Control System",
+     "desc": "3-floor elevator with button inputs and motor direction control logic.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Motor Control",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#05",
+     "title": "Temperature Monitoring System",
+     "desc": "Fan control based on temperature sensor readings with threshold logic.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Sensors",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#06",
+     "title": "Automatic Door System",
+     "desc": "Opens and closes a door automatically using a motion sensor trigger.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Motion Sensor",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#07",
+     "title": "Bottle Filling Plant",
+     "desc": "Automates the bottle-filling process with precise fill control.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Process Control",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#08",
+     "title": "Star-Delta Motor Starter",
+     "desc": "Automates motor transition from star to delta for reduced starting current.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Motor Control",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#09",
+     "title": "Factory Alarm System",
+     "desc": "Triggers alarms based on smoke, temperature, and emergency switch inputs.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Safety",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#10",
+     "title": "HMI-Based Home Automation",
+     "desc": "Controls lights and fans in a home setup via HMI touchscreen interface.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "HMI",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Advanced Industrial Projects",
+   "badge": "#11 — #21",
+   "mega": false,
+   "items": [
+    {
+     "num": "#11",
+     "title": "Automatic Warehouse Sorting",
+     "desc": "Sorts packages by size or weight automatically in a warehouse environment.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Industrial",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#12",
+     "title": "Batch Processing Plant",
+     "desc": "Automates chemical batch production with sequenced process control.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Process",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#13",
+     "title": "Smart Parking Management",
+     "desc": "Parking lot management with availability indication and fee calculation.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Smart System",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#14",
+     "title": "Industrial HVAC Control",
+     "desc": "Automates heating, ventilation, and air conditioning in an industrial plant.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "HVAC",
+       false
+      ]
+     ]
+    },
+    {
+     "num": "#15",
+     "title": "Bottle Filling & Capping Line",
+     "desc": "Full production line automation for filling, capping, and labeling bottles.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Production",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#16",
+     "title": "Batch Mixing & Monitoring",
+     "desc": "Mixes multiple ingredients in precise proportions with real-time monitoring.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Monitoring",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#17",
+     "title": "Multi-Zone HVAC + Energy Optimization",
+     "desc": "Controls temperature and humidity across factory zones with energy-saving logic.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "HVAC",
+       false
+      ]
+     ]
+    },
+    {
+     "num": "#18",
+     "title": "Industrial Boiler Control",
+     "desc": "Automates boiler operation with multi-level safety features and fault management.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Safety",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#19",
+     "title": "Smart Packaging System",
+     "desc": "Automates packaging of products into cartons with sorting logic.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Packaging",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#20",
+     "title": "Warehouse AGV Control",
+     "desc": "Controls Automated Guided Vehicles to transport materials within a warehouse.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "AGV",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#21",
+     "title": "Conveyor with Defect Detection",
+     "desc": "Sorts products and detects defects automatically on a conveyor belt system.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Vision",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Advanced Projects — Without SCADA",
+   "badge": "#22 — #28",
+   "mega": false,
+   "items": [
+    {
+     "num": "#22",
+     "title": "Automatic Traffic Control System",
+     "desc": "Controls traffic lights based on real-time vehicle density using sensors.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Real-time",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#23",
+     "title": "Conveyor Sorting (Advanced)",
+     "desc": "Sorts packages by size or color using advanced sensors and actuator arrays.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Sensors",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#24",
+     "title": "Bottle Filling & Capping (Advanced)",
+     "desc": "Advanced automation of bottle filling and sealing.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Process",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#25",
+     "title": "Industrial Batch Mixing",
+     "desc": "Automates industrial batch production mixing with sequence control.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Process",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#26",
+     "title": "Smart Home Automation",
+     "desc": "Controls and monitors home appliances using PLC logic.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "IoT",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#27",
+     "title": "Automatic Car Parking System",
+     "desc": "Manages parking slots in an automated car parking structure.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Automation",
+       true
+      ]
+     ]
+    },
+    {
+     "num": "#28",
+     "title": "Temperature & Humidity Control",
+     "desc": "Controls temperature and humidity in an industrial setting with precision logic.",
+     "tags": [
+      [
+       "PLC",
+       false
+      ],
+      [
+       "Environment",
+       true
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "cat": "Industrial Automation",
+   "tags": [
+    "PLC",
+    "SCADA",
+    "HMI (Siemens)",
+    "VFD",
+    "WCS",
+    "TCS"
+   ]
+  },
+  {
+   "cat": "Cargo & Logistics",
+   "tags": [
+    "ASRS",
+    "SRM",
+    "ETV",
+    "CMS",
+    "Dock Levelers",
+    "CHS"
+   ]
+  },
+  {
+   "cat": "Design & Simulation",
+   "tags": [
+    "AutoCAD",
+    "SolidWorks",
+    "MATLAB",
+    "HVAC Design"
+   ]
+  },
+  {
+   "cat": "Digital & Software",
+   "tags": [
+    "Microsoft Office",
+    "Adobe Photoshop",
+    "Illustrator",
+    "Premiere Pro"
+   ]
+  },
+  {
+   "cat": "Soft Skills",
+   "tags": [
+    "Leadership",
+    "Public Speaking",
+    "Teamwork",
+    "Planning & Reporting"
+   ]
+  },
+  {
+   "cat": "Networking & IT",
+   "tags": [
+    "Industrial Networking",
+    "IT Infrastructure",
+    "Electrical Systems",
+    "Troubleshooting"
+   ]
+  }
+ ],
+ "edu": [
+  {
+   "degree": "B.Sc. in Electrical Engineering",
+   "inst": "IUBAT – International University of Business Agriculture and Technology",
+   "year": "Passing Year: 2023",
+   "result": "CGPA: 3.77 / 4.00"
+  },
+  {
+   "degree": "Higher Secondary Certificate (H.S.C)",
+   "inst": "Uttara High School and College",
+   "year": "Passing Year: 2018",
+   "result": "GPA: 4.25 / 5.00"
+  },
+  {
+   "degree": "Secondary School Certificate (S.S.C)",
+   "inst": "Ashraf Textile Mills High School",
+   "year": "Passing Year: 2016",
+   "result": "GPA: 5.00 / 5.00"
+  }
+ ]
+}
