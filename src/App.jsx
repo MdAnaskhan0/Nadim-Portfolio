@@ -41,7 +41,7 @@ function Nav() {
 }
 
 function Hero() {
-  const stats = [['3.77', 'B.Sc CGPA'], ['2+', 'Years Exp.'], ['34', 'Projects'], ['4', 'Certifications']]
+  const stats = [['3.77', 'B.Sc CGPA'], ['3+', 'Years Exp.'], ['34', 'Projects'], ['4', 'Certifications']]
   return (
     <section id="hero" className="px-5 pb-16 pt-28 md:pl-20 md:pr-10">
       <div className="mx-auto grid max-w-6xl items-end gap-8 lg:grid-cols-[1fr_360px]">
